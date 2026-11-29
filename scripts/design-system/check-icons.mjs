@@ -51,6 +51,7 @@ const nonIconDependencies = new Set([
   "dockview-react",
   "echarts", // Chart marks; not an icon library.
   "emoji-mart",
+  "fast-check", // Property tests; not an icon catalog.
   "flexlayout-react",
   "jsdom",
   "mdast", // Type-only module supplied by @types/mdast.

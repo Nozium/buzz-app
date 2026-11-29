@@ -96,8 +96,7 @@
       "includes": [
         "src/**/*.tsx",
         "!src/**/*.test.tsx",
-        "!src/features/profiles/AvatarEditor.tsx",
-        "!src/bundled/agents/AgentCreateHeader.tsx"
+        "!src/features/profiles/AvatarEditor.tsx"
       ],
       "plugins": ["./src/shared/avatar-source.grit"]
     },
